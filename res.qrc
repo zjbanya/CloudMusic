@@ -1,0 +1,14 @@
+<RCC>
+    <qresource prefix="/">
+        <file>otfs/Font Awesome 6 Free-Solid-900.otf</file>
+        <file>imgs/620661e.jpg</file>
+        <file>imgs/1760197398304.gif</file>
+        <file>imgs/wangyiyuny.png</file>
+        <file>imgs/wangyiyunyLog.png</file>
+        <file>imgs/GkAyNMBaAAUif_A.jpeg</file>
+        <file>imgs/QQ20251115-191121.png</file>
+        <file>imgs/Mic.png</file>
+        <file>imgs/Mic_1.png</file>
+        <file>imgs/seach.svg</file>
+    </qresource>
+</RCC>
